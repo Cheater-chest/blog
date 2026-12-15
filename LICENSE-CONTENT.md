@@ -29,4 +29,4 @@
 
 ---
 
-Copyright (c) 2026 ZSYZ_CPY. 文章内容保留署名权，按上述 CC 协议授权使用。
+Copyright © 2026 ZSYZ_CPY. 文章内容保留署名权，按上述 CC 协议授权使用。
