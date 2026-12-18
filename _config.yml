@@ -55,3 +55,4 @@ exclude:
   - vendor
   - template.md
   - CONTRIBUTING.md
+  - assets/katex/LICENSE
