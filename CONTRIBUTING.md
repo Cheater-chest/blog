@@ -1,11 +1,11 @@
-# ZSYZ_CPY 的博客
+# 参与贡献
 
-基于 **Jekyll + GitHub Pages + Giscus** 的个人博客。
+欢迎提交 Issue 与 Pull Request。
 
 ## 目录结构
 
 ```
-blogs/
+blog/
 ├── _config.yml        # 站点主配置（标题、URL、分页、插件）
 ├── Gemfile            # 本地预览依赖（github-pages 官方依赖组）
 ├── index.html         # 首页（分页文章列表）
