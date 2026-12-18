@@ -54,4 +54,4 @@ exclude:
   - Gemfile.lock
   - vendor
   - template.md
-  - README.md
+  - CONTRIBUTING.md
