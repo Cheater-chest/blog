@@ -1,8 +1,8 @@
 /* ============ Jekyll 博客基础样式 ============ */
 :root {
   --bg: #ffffff;
-  --fg: #1f2933;
-  --muted: #6b7280;
+  --fg: #000000;
+  --muted: #a2a2a2;
   --accent: #2563eb;
   --border: #e5e7eb;
   --code-bg: #f3f4f6;
@@ -11,9 +11,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #111827;
-    --fg: #e5e7eb;
-    --muted: #9ca3af;
+    --bg: #3d3d3d;
+    --fg: #ebebeb;
+    --muted: #d4d4d4;
     --accent: #60a5fa;
     --border: #374151;
     --code-bg: #1f2937;
