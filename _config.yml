@@ -57,3 +57,4 @@ exclude:
   - CONTRIBUTING.md
   - assets/katex/LICENSE
   - LICENSE
+  - LICENSE_CONTENT.md
