@@ -8,7 +8,7 @@
 
 ## KaTeX 0.18.4
 
-- 用途：数学公式渲染（`\\(...\\)` / `$$...$$`）
+- 用途：数学公式渲染（`\(...\)` / `$$...$$`）
 - 主页：https://katex.org/
 - 许可：MIT License
 - 全文：[`assets/katex/LICENSE`](assets/katex/LICENSE)
